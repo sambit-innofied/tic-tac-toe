@@ -1,16 +1,45 @@
-# React + Vite
+# TIC-TAC-TOE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Master Strategy. Outsmart Opponents. Win Every Time.
 
-Currently, two official plugins are available:
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-ES6-blue" />
+  <img src="https://img.shields.io/badge/HTML-5-orange" />
+  <img src="https://img.shields.io/badge/CSS-3-blue" />
+  <img src="https://img.shields.io/badge/License-MIT-green" />
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Built with modern tools and technologies.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Table of Contents
+- [Overview](#overview)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+- [Usage](#usage)
+- [Testing](#testing)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Overview
+This project is a simple yet interactive Tic-Tac-Toe game designed using HTML, CSS, and JavaScript. It allows users to play against another player with smooth UI interactions.
+
+---
+
+## Getting Started
+
+### Prerequisites
+Make sure you have the following:
+
+- Programming Language: JavaScript  
+- Package Manager: npm (optional, only if using bundlers or dev tools)
+
+### Installation
+
+Follow these steps to set up the project:
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/tic-tac-toe.git
